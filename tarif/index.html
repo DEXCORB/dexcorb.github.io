@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oburiks'te bir tarif</title>
+<meta name="description" content="Bu tarifi Oburiks uygulamasında açın: malzemeler, yapılışı, kalorisi ve market fiyatlarıyla maliyeti.">
+<meta property="og:title" content="Oburiks'te bir tarif">
+<meta property="og:description" content="Malzemeleri, yapılışı, kalorisi ve market fiyatlarıyla maliyeti Oburiks'te.">
+<meta property="og:image" content="https://dexcorb.github.io/ikon.png">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="../stil.css">
+<link rel="icon" href="../favicon.png">
+<style>
+.dugme{display:block;text-align:center;padding:14px;border-radius:14px;font-weight:800;text-decoration:none;margin:12px 0}
+.ana{background:#F0700C;color:#fff}
+.ikinci{border:2px solid #F0700C;color:#F0700C}
+</style>
+</head>
+<body>
+<main>
+<header><img src="../ikon.png" alt=""><a href="../">Oburiks</a></header>
+
+<h1>Bu tarif Oburiks'te</h1>
+<p>Size paylaşılan tarifi görmek için Oburiks uygulamasında açın. Uygulama yüklü değilse önce Google Play'den indirin, sonra bu bağlantıya tekrar dokunun.</p>
+
+<a id="ac" class="dugme ana" href="https://play.google.com/store/apps/details?id=com.dexcorb.oburiks">Oburiks'te aç</a>
+<a class="dugme ikinci" href="https://play.google.com/store/apps/details?id=com.dexcorb.oburiks">Google Play'den indir</a>
+
+<footer>© 2026 DEXCORB</footer>
+</main>
+<script>
+// Uygulama yüklüyse "Oburiks'te aç" tarifi uygulamada açar; yüklü değilse Google Play açılır
+(function () {
+  var id = new URLSearchParams(location.search).get('id');
+  if (!id || !/^\d+$/.test(id)) return;
+  var play = 'https://play.google.com/store/apps/details?id=com.dexcorb.oburiks';
+  document.getElementById('ac').href = 'intent://tarif/' + id +
+    '#Intent;scheme=tarifuygulamasi;package=com.dexcorb.oburiks;S.browser_fallback_url=' +
+    encodeURIComponent(play) + ';end';
+})();
+</script>
+</body>
+</html>
