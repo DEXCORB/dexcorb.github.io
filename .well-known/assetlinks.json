@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.dexcorb.oburiks",
+      "sha256_cert_fingerprints": ["2E:B3:A4:77:74:85:88:CD:17:15:DD:C4:3D:90:45:91:D4:9B:37:6E:0D:B3:33:3E:0F:A8:B3:59:57:81:95:DB"]
+    }
+  }
+]
